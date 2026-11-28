@@ -39,7 +39,7 @@
     "coincidentes": 302,
     "divergencias": 0,
     "tolerancia_absoluta": 5.1e-05,
-    "sha256_ipca": "0d66c612e02afd0b42d5499bd56d6c91ae617a515879355fca857a38d9300af2"
+    "sha256_ipca": "a766febf7b60d341a615453ce64e0d21544987f9db29f70911d094b75d64d9d7"
   },
   "escopo": "Confronto com snapshots; não equivale a reestimar microdados nem conferir edições históricas.",
   "origens": [
